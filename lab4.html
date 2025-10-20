@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activity 2</title>
+  
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: #f2f2f2;
+    }
+
+    .profile {
+      text-align: center;
+      background: rgb(130, 73, 242);
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      width: 300px;
+    }
+
+    .profile img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+    }
+
+    .profile h1 {
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .profile p {
+      font-size: 14px;
+      color: #333;
+    }
+
+    #btn-aboutme {
+      background-color: rgb(27, 164, 228);
+      color: wheat;
+      border: none;
+      padding: 10px 20px;
+      margin-top: 15px;
+      cursor: pointer;
+      border-radius: 8px;
+      font-size: 15px;
+    }
+
+    #btn-aboutme:hover {
+      background-color: rgb(58, 124, 222);
+    }
+
+    .hide {
+      display: none;
+    }
+
+    #info {
+      margin-top: 15px;
+      color: black;
+    }
+  </style>
+</head>
+<body>
+  <div class="profile">
+    <img src="https://scontent.fcgy2-2.fna.fbcdn.net/v/t39.30808-6/488073343_1921354015275689_1503053549216922043_n.jpg?stp=dst-jpg_s552x414_tt6&_nc_cat=104&ccb=1-7&_nc_sid=a5f93a&_nc_eui2=AeHlnTCjhIqtT_L9c2Sku4SRh4KKsdqFHPmHgoqx2oUc-brOAvlPu7xaEx2vWiSiC9aHEy_Ij_Ss4VW_zmpjz13x&_nc_ohc=T80cjc62zsgQ7kNvwF7Qlut&_nc_oc=Adli-sqBcc4vFUEcMsZXH9GxyfjhEbtM56zq8dBaTWLaOA9WSYW_mHX8bXtn_A7azTo&_nc_zt=23&_nc_ht=scontent.fcgy2-2.fna&_nc_gid=HX156fc3oPmd0bqPdSlvhA&oh=00_Afcb67ymNXZvxaTcW-_GSSj5hKj6lzrZ9IqzjhNuDd2N3Q&oe=68F3A0D6"Profile Image">
+    <h1>Johayya Indatoan</h1>
+    <p>“Small steps every day lead to big changes.”</p>
+
+    <button id="btn-aboutme">ABOUT ME</button>
+
+    <div id="info" class="hide">
+      <p>I am a simple person who loves to learn and grow.</p>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const btnAboutme = document.getElementById("btn-aboutme");
+      const divAboutme = document.getElementById("info");
+
+      btnAboutme.addEventListener("click", function () {
+        if (divAboutme.classList.contains("hide")) {
+          divAboutme.classList.remove("hide");
+          btnAboutme.textContent = "Show Less";
+        } else {
+          divAboutme.classList.add("hide");
+          btnAboutme.textContent = "ABOUT ME";
+        }
+      });
+    });
+  </script>
+</body>
+</html>
